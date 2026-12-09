@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #EEF2F6;
+}
+
+header{
+    width: 100%;
+    height: 230px;
+    background-color: #1B2538;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+    justify-content: space-between;
+}
+header h1{
+    color: #38BDF8;
+}
+header p{
+    color: #CBD5E1;
+}
+header nav a{
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    background-color: #3c414a;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 900;
+}
+header nav{
+    display: flex;
+    gap: 10px;
+}
+header nav a:hover{
+    background-color: #38BDF8;
+}
+.about-section{
+    background-color: white;
+    height: 30rem;
+    width: 62%;
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 60px #8888883b;
+}
+main{
+    margin: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+section p{
+    width: 100%;
+    height: 22%;
+    background-color: #f2f2f28d;
+    padding: 30px 10px;
+    font-size: 18px;
+}
+section img{
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    position: relative;
+    left: 35%;
+    top: 30px;
+    margin-bottom: 70px;
+}
+section figure figcaption{
+    font-size: 18px;
+    color: #64748B;
+    text-align: center;
+    
+}
+#center{
+    display: flex;
+    background-color: white;
+    height: 30rem;
+    width: 62%;
+        padding: 30px 30px;
+    font-size: 18px;
+    margin-top: 35px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 60px #8888883b;
+
+
+}
+section h2{
+    border-left: 5px solid #3a62c7;
+    padding-left: 10px;
+}
+.projects-container{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+.project-card{
+    width: 100%;
+    /* height: 20%; */
+    border: 1px solid rgba(207, 207, 207, 0.732);
+    padding: 20px 10px 0px 30px;
+    border-radius: 10px;
+    background-color: #F8FAFC;
+    margin-top: 20px;
+}
+div article h3{
+    font-weight: bolder;
+}
+.project-card p{
+    color: #5b5b5b;
+    margin-bottom: 40px;
+}
+.project-card a{
+    padding: 10px 14px;
+    background-color: #0284C7;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+}
